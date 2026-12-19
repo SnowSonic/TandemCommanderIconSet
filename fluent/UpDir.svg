@@ -33,35 +33,39 @@
    inkscape:current-layer="svg7" />
     
     <g
-   id="g7">
+   id="g7"
+   style="fill:#0070cb;fill-opacity:1">
         <g
    transform="matrix(0.875,0,0,0.909091,5,-0.727273)"
-   id="g4">
+   id="g4"
+   style="fill:#0070cb;fill-opacity:1">
             <path
    d="M3.429,3L6.857,6.3L6.857,7.4L4.571,7.4L4.571,11.8L2.289,11.8L2.289,7.4L0,7.4L0,6.3L3.429,3Z"
-   style="fill:rgb(15,108,189);fill-rule:nonzero;"
+   style="fill:#0070cb;fill-rule:nonzero;fill-opacity:1"
    id="path3" />
         </g>
         <g
    transform="matrix(0.666667,0,0,0.666667,0.333208,5.666667)"
-   id="g5">
+   id="g5"
+   style="fill:#0070cb;fill-opacity:1">
             <rect
    x="13"
    y="11"
    width="3"
    height="3"
-   style="fill:rgb(15,108,189);"
+   style="fill:#0070cb;fill-opacity:1"
    id="rect4" />
         </g>
         <g
    transform="matrix(0.666667,0,0,0.666667,-3.666792,5.666667)"
-   id="g6">
+   id="g6"
+   style="fill:#0070cb;fill-opacity:1">
             <rect
    x="13"
    y="11"
    width="3"
    height="3"
-   style="fill:rgb(15,108,189);"
+   style="fill:#0070cb;fill-opacity:1"
    id="rect5" />
         </g>
     </g>
