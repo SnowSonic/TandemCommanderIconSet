@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 16 16"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="GoToPathFromOtherPanel.svg"
+   width="16"
+   height="16"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="94.35"
+     inkscape:cx="10.005299"
+     inkscape:cy="10"
+     inkscape:current-layer="svg2" />
+  <g
+     id="g2"
+     transform="translate(-2,-2)">
+    <path
+       d="M 10.8211,10.5 H 14.5 C 14.7761,10.5 15,10.2761 15,10 15,9.72386 14.7761,9.5 14.5,9.5 H 10.8211 L 11.8196,8.6263 C 12.0274,8.44445 12.0485,8.12857 11.8666,7.92075 11.6848,7.71294 11.3689,7.69188 11.1611,7.87372 l -2,1.75 C 9.0526,9.71866 8.99036,9.85583 8.99036,10 c 0,0.1442 0.06224,0.2814 0.17074,0.3763 l 2,1.75 c 0.2078,0.1818 0.5237,0.1608 0.7055,-0.047 0.1819,-0.2079 0.1608,-0.5237 -0.047,-0.7056 z M 4,4 C 2.89543,4 2,4.89543 2,6 v 8 c 0,1.1046 0.89543,2 2,2 h 12 c 1.1046,0 2,-0.8954 2,-2 V 6 C 18,4.89543 17.1046,4 16,4 Z M 8,15 V 5 h 8 c 0.5523,0 1,0.44772 1,1 v 8 c 0,0.5523 -0.4477,1 -1,1 z"
+       fill="#d6e7fd"
+       id="path1" />
+    <path
+       d="M 10.8211,10.5 H 14.5 C 14.7761,10.5 15,10.2761 15,10 15,9.72386 14.7761,9.5 14.5,9.5 H 10.8211 L 11.8196,8.6263 C 12.0274,8.44445 12.0485,8.12857 11.8666,7.92075 11.6848,7.71294 11.3689,7.69188 11.1611,7.87372 l -2,1.75 C 9.0526,9.71866 8.99036,9.85583 8.99036,10 c 0,0.1442 0.06224,0.2814 0.17074,0.3763 l 2,1.75 c 0.2078,0.1818 0.5237,0.1608 0.7055,-0.047 0.1819,-0.2079 0.1608,-0.5237 -0.047,-0.7056 z M 4,4 C 2.89543,4 2,4.89543 2,6 v 8 c 0,1.1046 0.89543,2 2,2 h 12 c 1.1046,0 2,-0.8954 2,-2 V 6 C 18,4.89543 17.1046,4 16,4 Z M 3,6 C 3,5.44772 3.44772,5 4,5 H 7 V 15 H 4 C 3.44772,15 3,14.5523 3,14 Z m 5,9 V 5 h 8 c 0.5523,0 1,0.44772 1,1 v 8 c 0,0.5523 -0.4477,1 -1,1 z"
+       fill="#0070cb"
+       id="path2" />
+  </g>
+</svg>
